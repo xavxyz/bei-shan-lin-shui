@@ -4,7 +4,7 @@ gloss: "Les cinq souffles remontent à la source, le corps et l'esprit trouvent 
 slug: wu-qi-chao-yuan-shen-xin-ping-heng
 projects:
   - qi-gong
-status: in-progress
+status: made
 versions:
   - id: v1
     date: 2026-03-03
