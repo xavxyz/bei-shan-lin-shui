@@ -4,7 +4,7 @@
 title: 墨寺㞢文刻
 gloss: L'enseigne du Black Temple Tattoo et le nom chinois de Luciano, son créateur.
 slug: mo-si-wen-ke
-status: experiment # 戈說 : à présenter à Luciano
+status: experiment # 戈說 : présentée à Luciano (dit le 2026-12-09)
 versions:
   - id: v1
     date: 2026-08-30
