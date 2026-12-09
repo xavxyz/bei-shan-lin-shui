@@ -3,7 +3,7 @@
 # traduction, la lecture l'intention
 title: 一枝軒億橤塗位
 slug: yi-zhi-xuan-yi-rui-tu-wei
-status: in-progress
+status: made
 versions:
   - id: v1
     date: 2026-02-08
