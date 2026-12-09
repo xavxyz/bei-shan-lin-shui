@@ -4,7 +4,7 @@
 title: 墨寺㞢文刻
 gloss: L'enseigne du Black Temple Tattoo et le nom chinois de Luciano, son créateur.
 slug: mo-si-wen-ke
-status: experiment # 戈說 : présentée à Luciano (dit le 2026-12-09)
+status: experiment # 戈說 : présentée à Luciano le 2026-11-02
 versions:
   - id: v1
     date: 2026-08-30
@@ -69,3 +69,25 @@ versions:
             capture: scan
 published: true
 ---
+
+墨寺㞢文刻 = Black Temple Tatoo
+
+- 墨 noir profond, noir de l'encre de Chine
+- 寺 temple
+- 㞢 particule pour faire le lien, c'est peut-être en trop pour le nom d'un shop, je pense l'enlever en fait. J'avais choisi la version archaïque du caractère pour le lien avec la gravure
+- 文刻 tatouage
+- 文 à l'origine le tatouage : dans les formes très ancienne, le caractère montre un homme avec un motif sur la poitrine
+- 刻 graver
+
+- 血 le sang
+- 珠 la perle，caractère constitué de 玉 le jade précieux et 朱 la couleur vermilion
+
+玄鋒 aiguille noire, aiguille mystérieuse, résonance avec le taoïsme
+
+- 玄 le noir mystérieux
+- 鋒 aiguille, Shanshan mon prof dit que la calligraphie c'est danser sur la pointe d'une aiguille (c'est un clin d'œil)
+
+路此岸 lu-ci-an « Le chemin, sur cette rive »
+
+- 路 lu (lou) le chemin, nom de famille classique chinois
+- 此 cette 岸 rive : terme bouddhique pour « cette rive », par opposition à 彼岸, l'autre rive (l'éveil).
