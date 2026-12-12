@@ -1,6 +1,6 @@
 ---
 # la feuille ① de Notion, 戈澤宇早上練習 (1.26), et le 莊子 de la feuille ② (應帝王, signé 小寒二十六)
-# sont perdus ; ses citations sont devenues shen-shu-qu-qiao-shou-hun et chuan-bu-xi-hu, le 莊子 est
+# sont perdus ; ses citations sont devenues shen-shu-qu-qiao-shou-hun et xing-zhu-zuo-wo-chuan-bu-xi-hu, le 莊子 est
 # abandonné, et le projet shu-hu-hun-dun avec lui : la pièce est désormais les deux premiers vers
 # du 《元陽洞》, une nouvelle v1
 # 唐順之, 荊川集 卷三 (四庫全書本, zh.wikisource), série 蠡南雜詩 ; 元陽洞 est une grotte. Le poème :
