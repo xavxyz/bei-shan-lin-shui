@@ -13,9 +13,9 @@ Des feuilles pour travailler **les cinq pas** (`GLOSSARY.md`) : 楷書, 行書, 
 `$ARGUMENTS` donne un slug ou un texte.
 
 - **Un slug** : les colonnes de la dernière version, sans le 款. D'une pièce longue, le calligraphe choisit la phrase.
-- **Un texte** : en traditionnel ; donné en simplifié, le convertir et faire confirmer chaque caractère changé. Si une pièce de `content/` le porte, prendre son slug. Sinon, la commande exigeant une pièce qui existe, emprunter `lian-dan` : seul son texte est remplacé, et son titre, 煉丹, reste en tête de la page à l'écran, pas sur le papier. Le dire au calligraphe.
+- **Un texte** : en traditionnel ; donné en simplifié, le convertir et faire confirmer chaque caractère changé. La commande exige une pièce qui existe : prendre le slug de celle de `content/` qui porte tout le texte, sinon de celle qui porte la première phrase, sinon emprunter `lian-dan`. Seul le texte de la pièce est remplacé : son titre reste en tête de la page à l'écran, pas sur le papier. Le dire au calligraphe quand ce titre n'est pas celui du texte.
 
-Retirer la ponctuation avant de compter. Un caractère répété garde une place par occurrence.
+Retirer la ponctuation avant de compter. Dans une phrase, un caractère répété garde une place par occurrence. Mais une colonne faite d'un seul caractère, répété ou non, compte pour ce caractère ; les colonnes voisines de ce genre forment une phrase, où le même caractère de suite ne compte qu'une fois : 修修修修修 / 養養養養養 / 虛虛虛虛虛 donne 修養虛, 龍龍龍龍 / 龍龍 / 騰騰騰 donne 龍騰.
 
 Fini quand chaque phrase est écrite en traditionnel, avec son nombre de caractères.
 
@@ -30,40 +30,33 @@ Une feuille par phrase, N étant son nombre de caractères :
 
 Passer à **par pas** quand le calligraphe le demande, ou veut travailler l'enchaînement des caractères.
 
-Le carreau, en mm, selon N :
+N va jusqu'à 7 dans la disposition par caractère, jusqu'à 8 par pas : au-delà, le carreau passe sous 33 mm. Couper alors la phrase sur plusieurs feuilles, là où elle respire.
 
-| N             | 1 à 3 | 4    | 5   | 6 et 7 | 8    | 9    | 10   |
-| ------------- | ----- | ---- | --- | ------ | ---- | ---- | ---- |
-| Par caractère | 53,4  | 42,5 | 36  | 36     | 32,1 | 28,6 | 25,7 |
-| Par pas       | 51,4  | 45   | 36  | 34     | 33,4 | 29,7 | 26,7 |
-
-Sous 33 mm, couper la phrase sur plusieurs feuilles, là où elle respire.
-
-Fini quand chaque feuille a sa phrase, sa disposition et un carreau d'au moins 33 mm.
+Fini quand chaque feuille a sa phrase, sa disposition et un N dans cette limite.
 
 ## 3. Générer
 
-Deux phrases par caractère, une feuille chacune, sur la pièce empruntée :
+Deux phrases par caractère, une feuille chacune, qu'aucune pièce ne porte :
 
 ```sh
 pnpm grilles lian-dan \
-  --texte '行行行行行/住住住住住/坐坐坐坐坐/臥臥臥臥臥/傳傳傳傳傳/不不不不不/習習習習習/乎乎乎乎乎' \
+  --texte '上上上上上/善善善善善/若若若若若/水水水水水/知知知知知/足足足足足/常常常常常/樂樂樂樂樂' \
   --format '[(4x5), (4x5)]' \
-  --out grilles/xing-zhu-zuo-wo-5pas.html
+  --out grilles/shang-shan-ruo-shui-5pas.html
 ```
 
 Par pas sur plusieurs feuilles, les cinq colonnes de la première phrase viennent avant celles de la seconde.
 
-- `--out` est toujours donné, en `grilles/<slug ou pinyin du texte>-5pas.html`, depuis la racine du checkout : sans lui, la page remplace la grille de la pièce.
+- `--out` est toujours donné, en `grilles/<slug, ou pinyin de la première phrase si la pièce est empruntée>-5pas.html`, depuis la racine du checkout : sans lui, la page remplace la grille de la pièce.
 - Comparer les deux dispositions demande deux pages, `-5pas-par-caractere` et `-5pas-par-pas` : `--texte` vaut pour tous les formats d'une page.
 
-Fini quand le résumé dit que les colonnes « tombent une à une » et donne le carreau attendu pour chaque feuille.
+Fini quand le résumé dit que les colonnes « tombent une à une » et donne à chaque feuille un carreau d'au moins 33 mm.
 
 ## 4. Remettre
 
 Remettre la page comme l'étape 4 de `grilles`, en y ajoutant :
 
 - l'ordre des pas sur la feuille, selon la disposition ;
-- le conseil d'écrire sur la grille seule, avec le 九宮格 au besoin : le modèle est toujours en 楷書, son calque n'aide que le premier pas. La page s'ouvre caractères affichés ; ajouter `?caracteres=masques` au lien `file://` l'ouvre sur la grille seule.
+- le conseil d'écrire sur la grille seule, avec le 九宮格 au besoin : le modèle est toujours en 楷書, son calque n'aide que le premier pas. Ajouter `?caracteres=masques` au lien `file://` l'ouvre caractères masqués.
 
 Fini quand le calligraphe a la commande qui ouvre chaque page et l'ordre des pas.
