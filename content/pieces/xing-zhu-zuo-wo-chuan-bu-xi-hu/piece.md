@@ -6,7 +6,7 @@
 # le second groupe du format (1x6/2) est le 款, laissé pour la signature : sans colonne, exprès
 title: 行住坐臥，傳不習乎
 slug: xing-zhu-zuo-wo-chuan-bu-xi-hu
-status: idea
+status: made
 projects: []
 source:
   author: 曾子
